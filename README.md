@@ -1,6 +1,6 @@
 # RealSense SDK 2.0 Cinderblock
 
-A CinderBlock for integrating [RealSense D4xx and D5xx](https://www.realsenseai.com/products/) with the Cinder.  
+A CinderBlock for integrating the [RealSense D4xx and D5xx](https://www.realsenseai.com/products/) lines of hardware with Cinder 0.9.3-Release or later
 
 ![Color and Depth Streams rendered in Cinder](images/CiRS2Sample.png)
 
