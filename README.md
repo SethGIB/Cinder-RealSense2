@@ -60,7 +60,7 @@ private:
 
 static void prepareSettings(App::Settings* settings)
 {
-	settings->setWindowSize(640, 720);
+	settings->setWindowSize(1280, 720);
 	settings->setFrameRate(30.0f);
 }
 
