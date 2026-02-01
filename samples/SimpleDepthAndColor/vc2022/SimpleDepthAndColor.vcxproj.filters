@@ -1,0 +1,151 @@
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Blocks">
+      <UniqueIdentifier>{13367472-96FE-42DB-987B-449EB9F729F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2">
+      <UniqueIdentifier>{169B33E5-C32B-45FB-A3F2-87371C682C29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2\include">
+      <UniqueIdentifier>{57FD5956-2F8F-4995-9BC1-BB6544A1A647}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2\include\librealsense2">
+      <UniqueIdentifier>{BE65291D-233B-41E4-BFA9-3B850A8F8F70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2\include\librealsense2\h">
+      <UniqueIdentifier>{B647BB84-4C96-43A8-BE98-84DDB9686897}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2\include\librealsense2\hpp">
+      <UniqueIdentifier>{6E92C343-1A36-4BB0-95BA-357116B4DC55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Blocks\Cinder-RealSense2\include\librealsense2-gl">
+      <UniqueIdentifier>{9EDE927E-F5AA-4DED-A21F-7912CF134223}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\src\SimpleDepthAndColorApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\SimpleDepthAndColorApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="..\include\Resources.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\rs.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\rs_advanced_mode.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\rsutil.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\rs.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\rs_advanced_mode.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_advanced_mode_command.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_config.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_context.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_device.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_frame.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_internal.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_option.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_pipeline.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_processing.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_record_playback.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_sensor.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\h\rs_types.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_context.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_device.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_export.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_frame.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_internal.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_options.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_pipeline.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_processing.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_record_playback.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_sensor.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_serializable_device.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2\hpp\rs_types.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2\hpp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2-gl\rs_processing_gl.h">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2-gl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\librealsense2-gl\rs_processing_gl.hpp">
+      <Filter>Blocks\Cinder-RealSense2\include\librealsense2-gl</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\include\Resources.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resources.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

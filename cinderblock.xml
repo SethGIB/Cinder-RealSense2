@@ -22,14 +22,10 @@
 	<headerPattern>include/librealsense2/hpp/*.hpp</headerPattern>
 	<headerPattern>include/librealsense2-gl/*.h</headerPattern>
 	<headerPattern>include/librealsense2-gl/*.hpp</headerPattern> 	
-	
-	<platform compiler="vc2022">
-		<platform config="Debug">
-			<staticLibrary>lib/msw/$(PlatformTarget)/$(Configuration)/$(PlatformToolset)/realsense2-all.lib</staticLibrary>
-		</platform>
-		<platform config="Release">
-			<staticLibrary>lib/msw/$(PlatformTarget)/$(Configuration)/$(PlatformToolset)/realsense2-all.lib</staticLibrary>
-		</platform>	
+
+	<platform os="msw">
+		<libraryPath>lib/msw/$(PlatformTarget)/$(Configuration)/$(PlatformToolset)</libraryPath>
+		<staticLibrary>lib/msw/$(PlatformTarget)/$(Configuration)/$(PlatformToolset)/realsense2-all.lib</staticLibrary>
 	</platform>
 </block>
 </cinder>
