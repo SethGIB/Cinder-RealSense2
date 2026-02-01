@@ -13,7 +13,7 @@ Feel free to [shoot me a request/issue/PR](mailto:seth@goindiebro.com)
 
 ## Requirements
 
-- **Cinder**: 0.9.3 release or later from [GitHub](https://github.com/cinder/Cinder)
+- **Cinder**: 0.9.3 release or later from [GitHub](https://github.com/cinder/Cinder) or [Download :: Cinder](https://libcinder.org/download)
 - **RealSense Camera**: [D4xx, D5xx](https://www.realsenseai.com/products/) (tested on D415)
 - **Windows 10/11**
 
