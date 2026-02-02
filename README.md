@@ -24,7 +24,7 @@ Feel free to [shoot me a request/issue/PR](mailto:seth@goindiebro.com)
 
 ## Getting Started
 
-Install [Git LFS](https://git-lfs.com/) (for the static libs) and Clone this into your `Cinder/blocks` directory
+Install [Git LFS](https://git-lfs.com/) (for the static libs) and Clone this into your `Cinder/blocks` directory. The debug static lib is about 670M, so it might take a little bit.
   
 **Building the libraries from source:**
 - Clone the [RealSense SDK source](https://github.com/realsenseai/librealsense)
